@@ -1,5 +1,6 @@
 import streamlit as st
 import pandas as pd
+import risk_guide # noqa: F401  (adds the category tables)
 
 from auth import (
     authenticate, register_resident, login_user, logout_user,
